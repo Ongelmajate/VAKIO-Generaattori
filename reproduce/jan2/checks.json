@@ -1,0 +1,11 @@
+{
+  "rows": 10,
+  "matches": 13,
+  "unique": true,
+  "price": 2.5,
+  "rankedWithinEachGroup": true,
+  "allPositiveSnapshotEVWithoutGuarantee": true,
+  "allMinimumWinPassAtSnapshot": true,
+  "modelCodeSha256": "6a61be49285929c469e74c0e79ef769b54799843a57df630f0e2a29dfc6a7512",
+  "generatorCodeSha256": "f77b6e60ad6ff331626b63b882a9363f27c0b11b3fac1f64bbc47157d18198bc"
+}

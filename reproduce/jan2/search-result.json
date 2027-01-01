@@ -1,0 +1,964 @@
+{
+  "drawId": 100587,
+  "round": "Lauantaivakio 1",
+  "date": "2027-01-02",
+  "closing": "2027-01-02T16:58:00+02:00",
+  "priceEUR": 0.25,
+  "minWinEUR": 5000,
+  "maxExistingUnits": 1,
+  "requestedGroupSize": 5,
+  "method": "VAKIO 80% normalized bookmaker odds +20% project goals/xG Poisson, unchanged model math",
+  "market": {
+    "observedAt": "2027-01-01T18:00:00+02:00",
+    "source": "Veikkaus Pitkäveto, browser read 1X2 pre-match odds",
+    "sources": [
+      "https://vedot-icasino.veikkaus.fi/fi/pitkaveto/lajit/11-jalkapallo/92-englanti/626-valioliiga",
+      "https://vedot-icasino.veikkaus.fi/fi/pitkaveto/lajit/11-jalkapallo/92-englanti/430-englanti-league-one",
+      "https://vedot-icasino.veikkaus.fi/fi/pitkaveto/lajit/11-jalkapallo/92-englanti/534-englanti-league-two",
+      "https://vedot-icasino.veikkaus.fi/fi/pitkaveto/lajit/11-jalkapallo/86-espanja/529-espanja-laliga"
+    ],
+    "matches": [
+      [
+        3,
+        "Arsenal",
+        "Ipswich",
+        1.16,
+        8,
+        14.5
+      ],
+      [
+        3,
+        "Liverpool",
+        "Coventry",
+        1.22,
+        7,
+        11
+      ],
+      [
+        3,
+        "Brentford",
+        "Crystal Palace",
+        1.57,
+        4.35,
+        5.35
+      ],
+      [
+        3,
+        "Sunderland",
+        "Hull City",
+        1.95,
+        3.33,
+        4.15
+      ],
+      [
+        3,
+        "Nottingham",
+        "Fulham",
+        1.87,
+        3.55,
+        4.2
+      ],
+      [
+        3,
+        "Bournemouth",
+        "Aston Villa",
+        2.13,
+        3.8,
+        3.15
+      ],
+      [
+        0,
+        "Plymouth",
+        "Luton",
+        3.45,
+        3.85,
+        1.92
+      ],
+      [
+        0,
+        "Stockport",
+        "Burton Albion",
+        1.27,
+        6,
+        8.75
+      ],
+      [
+        0,
+        "Cambridge United",
+        "Mansfield",
+        2.2,
+        3.35,
+        3.15
+      ],
+      [
+        1,
+        "Gillingham",
+        "Exeter",
+        2.24,
+        3.3,
+        3.09
+      ],
+      [
+        1,
+        "Northampton",
+        "Bristol Rovers",
+        2.62,
+        3.15,
+        2.65
+      ],
+      [
+        5,
+        "Levante",
+        "Valencia",
+        2.55,
+        3.24,
+        2.83
+      ],
+      [
+        5,
+        "Real Sociedad",
+        "Osasuna",
+        1.65,
+        4.05,
+        5
+      ]
+    ]
+  },
+  "source": {
+    "url": "https://www.veikkaus.fi/odds_data/vakio_1.zip",
+    "headers": {
+      "content-type": "application/zip",
+      "content-length": "855441",
+      "date": "Fri, 01 Jan 2027 15:53:59 GMT",
+      "last-modified": "Fri, 01 Jan 2027 15:50:05 GMT",
+      "etag": "\"80e3008c497d5cb42ec777ab9eeac9a3\"",
+      "accept-ranges": "bytes",
+      "x-cache": "Hit from cloudfront",
+      "via": "1.1 a9e92beb1f5ebae65f09cb0119f36d7a.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "LAX54-P9",
+      "x-amz-cf-id": "ov9Md__5CvhEg-4w8L0oIYu7qAUhx2uwBOoInETpsdkj-EBUKAdJTQ==",
+      "age": "21",
+      "x-envoy-upstream-service-time": "352",
+      "server": "envoy",
+      "connection": "close"
+    }
+  },
+  "sourceHeader": "Vakio 1 Draw:100587 Avoinna      132529.00 EUR: (yhdistelmia:259122 kpl, ylim. potti:       0.00)",
+  "turnoverEUR": 132529,
+  "impliedFullHitPool": [
+    34457.54,
+    34457.55
+  ],
+  "singleQuotes": [
+    200000,
+    200000,
+    200000,
+    200000,
+    200000
+  ],
+  "matches": [
+    {
+      "number": 1,
+      "league": 3,
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "odds": [
+        1.16,
+        8,
+        14.5
+      ],
+      "market": [
+        0.8163265306122449,
+        0.1183673469387755,
+        0.06530612244897958
+      ],
+      "poisson": [
+        0.7134337603924089,
+        0.17530299787204548,
+        0.11126324173554564
+      ],
+      "p": [
+        0.7957479765682778,
+        0.1297544771254295,
+        0.0744975463062928
+      ],
+      "goals": [
+        2.279875525758966,
+        0.7756955580399039
+      ],
+      "historyGames": [
+        18,
+        18
+      ],
+      "xgGames": [
+        16,
+        16
+      ],
+      "q": [
+        0.835243607059587,
+        0.10501286510876864,
+        0.0597435278316444
+      ]
+    },
+    {
+      "number": 2,
+      "league": 3,
+      "home": "Liverpool",
+      "away": "Coventry",
+      "odds": [
+        1.22,
+        7,
+        11
+      ],
+      "market": [
+        0.7780921584478578,
+        0.13561034761519808,
+        0.08629749393694423
+      ],
+      "poisson": [
+        0.7224329352580244,
+        0.16025202814039374,
+        0.1173150366015819
+      ],
+      "p": [
+        0.7669603138098912,
+        0.14053868372023723,
+        0.09250100246987177
+      ],
+      "goals": [
+        2.5648794351385216,
+        0.9478497240536149
+      ],
+      "historyGames": [
+        18,
+        18
+      ],
+      "xgGames": [
+        16,
+        16
+      ],
+      "q": [
+        0.7979951557772261,
+        0.12799840035011206,
+        0.07400644387266184
+      ]
+    },
+    {
+      "number": 3,
+      "league": 3,
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "odds": [
+        1.57,
+        4.35,
+        5.35
+      ],
+      "market": [
+        0.6044569692089918,
+        0.21816033141565913,
+        0.17738269937534903
+      ],
+      "poisson": [
+        0.607825843276541,
+        0.20280905117166756,
+        0.18936510555179142
+      ],
+      "p": [
+        0.6051307440225017,
+        0.2150900753668608,
+        0.17977918061063752
+      ],
+      "goals": [
+        2.134896214893963,
+        1.1104234189743454
+      ],
+      "historyGames": [
+        18,
+        18
+      ],
+      "xgGames": [
+        16,
+        16
+      ],
+      "q": [
+        0.5745893351643792,
+        0.2484437368425024,
+        0.1769669279931185
+      ]
+    },
+    {
+      "number": 4,
+      "league": 3,
+      "home": "Sunderland",
+      "away": "Hull City",
+      "odds": [
+        1.95,
+        3.33,
+        4.15
+      ],
+      "market": [
+        0.48650789459787724,
+        0.28489201035010825,
+        0.22860009505201456
+      ],
+      "poisson": [
+        0.4356786021190166,
+        0.2682517540346921,
+        0.29606964384629136
+      ],
+      "p": [
+        0.4763420361021051,
+        0.28156395908702503,
+        0.24209400481086993
+      ],
+      "goals": [
+        1.3824414916391599,
+        1.0898484263679062
+      ],
+      "historyGames": [
+        18,
+        18
+      ],
+      "xgGames": [
+        16,
+        16
+      ],
+      "q": [
+        0.42043816824996794,
+        0.2980762700993745,
+        0.2814855616506576
+      ]
+    },
+    {
+      "number": 5,
+      "league": 3,
+      "home": "Nottingham",
+      "away": "Fulham",
+      "odds": [
+        1.87,
+        3.55,
+        4.2
+      ],
+      "market": [
+        0.5070997364169713,
+        0.2671201428449962,
+        0.22578012073803247
+      ],
+      "poisson": [
+        0.5314173509087868,
+        0.2334334901079499,
+        0.2351491589832632
+      ],
+      "p": [
+        0.5119632593153345,
+        0.260382812297587,
+        0.22765392838707865
+      ],
+      "goals": [
+        1.7763053484095135,
+        1.1028695404148892
+      ],
+      "historyGames": [
+        18,
+        18
+      ],
+      "xgGames": [
+        16,
+        16
+      ],
+      "q": [
+        0.5358544167691599,
+        0.2648458073327347,
+        0.19929977589810532
+      ]
+    },
+    {
+      "number": 6,
+      "league": 3,
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "odds": [
+        2.13,
+        3.8,
+        3.15
+      ],
+      "market": [
+        0.44708387024483165,
+        0.25060227463723456,
+        0.30231385511793374
+      ],
+      "poisson": [
+        0.46161803330870704,
+        0.23275471645172405,
+        0.3056272502395689
+      ],
+      "p": [
+        0.4499907028576068,
+        0.24703276300013247,
+        0.3029765341422608
+      ],
+      "goals": [
+        1.7514827987709136,
+        1.3877063977560122
+      ],
+      "historyGames": [
+        18,
+        18
+      ],
+      "xgGames": [
+        16,
+        16
+      ],
+      "q": [
+        0.35579948539564926,
+        0.27333451546453985,
+        0.3708659991398109
+      ]
+    },
+    {
+      "number": 7,
+      "league": 0,
+      "home": "Plymouth",
+      "away": "Luton",
+      "odds": [
+        3.45,
+        3.85,
+        1.92
+      ],
+      "market": [
+        0.2707841090169789,
+        0.24265069509313691,
+        0.486565195889884
+      ],
+      "poisson": [
+        0.2780179797317158,
+        0.22757299815607632,
+        0.4944090221122079
+      ],
+      "p": [
+        0.27223088315992633,
+        0.2396351557057248,
+        0.4881339611343488
+      ],
+      "goals": [
+        1.3317438940400586,
+        1.8412237121459352
+      ],
+      "historyGames": [
+        22,
+        21
+      ],
+      "xgGames": [
+        0,
+        0
+      ],
+      "q": [
+        0.2540387386911544,
+        0.26467791954968345,
+        0.48128334175916215
+      ]
+    },
+    {
+      "number": 8,
+      "league": 0,
+      "home": "Stockport",
+      "away": "Burton Albion",
+      "odds": [
+        1.27,
+        6,
+        8.75
+      ],
+      "market": [
+        0.7370231284876988,
+        0.1560032288632296,
+        0.10697364264907172
+      ],
+      "poisson": [
+        0.7097573564308514,
+        0.17232666049826642,
+        0.11791598307088226
+      ],
+      "p": [
+        0.7315699740763293,
+        0.15926791519023697,
+        0.10916211073343385
+      ],
+      "goals": [
+        2.359123708116447,
+        0.8510091100450593
+      ],
+      "historyGames": [
+        22,
+        22
+      ],
+      "xgGames": [
+        0,
+        0
+      ],
+      "q": [
+        0.7435938549298644,
+        0.1504142489568321,
+        0.10599189611330351
+      ]
+    },
+    {
+      "number": 9,
+      "league": 0,
+      "home": "Cambridge United",
+      "away": "Mansfield",
+      "odds": [
+        2.2,
+        3.35,
+        3.15
+      ],
+      "market": [
+        0.4246051705059853,
+        0.27884518660094554,
+        0.29654964289306907
+      ],
+      "poisson": [
+        0.5067471027779461,
+        0.24089428919264436,
+        0.2523586080294096
+      ],
+      "p": [
+        0.44103355696037744,
+        0.2712550071192853,
+        0.2877114359203372
+      ],
+      "goals": [
+        1.689728163261237,
+        1.1205031412525213
+      ],
+      "historyGames": [
+        21,
+        21
+      ],
+      "xgGames": [
+        0,
+        0
+      ],
+      "q": [
+        0.5158399293739483,
+        0.251184646379283,
+        0.23297542424676862
+      ]
+    },
+    {
+      "number": 10,
+      "league": 1,
+      "home": "Gillingham",
+      "away": "Exeter",
+      "odds": [
+        2.24,
+        3.3,
+        3.09
+      ],
+      "market": [
+        0.4160240875376367,
+        0.2823921079043353,
+        0.30158380455802797
+      ],
+      "poisson": [
+        0.45324105792158464,
+        0.2846497767839606,
+        0.2621091652944547
+      ],
+      "p": [
+        0.42346748161442627,
+        0.2828436416802603,
+        0.2936888767053133
+      ],
+      "goals": [
+        1.288928921795086,
+        0.9069536090216438
+      ],
+      "historyGames": [
+        22,
+        22
+      ],
+      "xgGames": [
+        0,
+        0
+      ],
+      "q": [
+        0.42700654196440024,
+        0.30743271284020857,
+        0.2655607451953912
+      ]
+    },
+    {
+      "number": 11,
+      "league": 1,
+      "home": "Northampton",
+      "away": "Bristol Rovers",
+      "odds": [
+        2.62,
+        3.15,
+        2.65
+      ],
+      "market": [
+        0.3545564593199821,
+        0.29490092806931845,
+        0.35054261261069936
+      ],
+      "poisson": [
+        0.4705723597546601,
+        0.3039090211099459,
+        0.2255186191353939
+      ],
+      "p": [
+        0.3777596394069177,
+        0.29670254667744395,
+        0.3255378139156383
+      ],
+      "goals": [
+        1.1940964608817837,
+        0.7286947711587153
+      ],
+      "historyGames": [
+        22,
+        22
+      ],
+      "xgGames": [
+        0,
+        0
+      ],
+      "q": [
+        0.39809588844705684,
+        0.30523319424427864,
+        0.2966709173086645
+      ]
+    },
+    {
+      "number": 12,
+      "league": 5,
+      "home": "Levante",
+      "away": "Valencia",
+      "odds": [
+        2.55,
+        3.24,
+        2.83
+      ],
+      "market": [
+        0.37201037013595595,
+        0.2927859394588541,
+        0.33520369040518994
+      ],
+      "poisson": [
+        0.3489264697906078,
+        0.2643993650994853,
+        0.38667416510990693
+      ],
+      "p": [
+        0.3673935900668863,
+        0.2871086245869804,
+        0.34549778534613335
+      ],
+      "goals": [
+        1.2535649527410917,
+        1.3339784154144405
+      ],
+      "historyGames": [
+        17,
+        17
+      ],
+      "xgGames": [
+        17,
+        17
+      ],
+      "q": [
+        0.3151121641301149,
+        0.298570501550604,
+        0.38631733431928106
+      ]
+    },
+    {
+      "number": 13,
+      "league": 5,
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "odds": [
+        1.65,
+        4.05,
+        5
+      ],
+      "market": [
+        0.5755702408868045,
+        0.23449157962054998,
+        0.1899381794926455
+      ],
+      "poisson": [
+        0.4747982998128559,
+        0.22788526770428988,
+        0.2973164324828541
+      ],
+      "p": [
+        0.5554158526720149,
+        0.23317031723729797,
+        0.21141383009068723
+      ],
+      "goals": [
+        1.8242287155524604,
+        1.4044075372349114
+      ],
+      "historyGames": [
+        18,
+        17
+      ],
+      "xgGames": [
+        18,
+        17
+      ],
+      "q": [
+        0.6339876555319968,
+        0.21170838080721954,
+        0.15430396366078367
+      ]
+    }
+  ],
+  "favoriteRow": "1111122111121",
+  "groups": [
+    {
+      "existingUnits": 0,
+      "eligibleCount": 1335201,
+      "rows": [
+        {
+          "row": "1111111121122",
+          "p": 0.00002713460915803354,
+          "fairOdds": 36853.303991811415,
+          "existingUnits": 0,
+          "fullHitPayoutOrdinary": 34457.54,
+          "fullHitPayoutSoleGuarantee": 200000,
+          "publicProduct": 0.000013690351270712122,
+          "deviations": [
+            6,
+            7,
+            9,
+            13
+          ]
+        },
+        {
+          "row": "111X11211X222",
+          "p": 0.000025375237107700353,
+          "fairOdds": 39408.4987563147,
+          "existingUnits": 0,
+          "fullHitPayoutOrdinary": 34457.54,
+          "fullHitPayoutSoleGuarantee": 200000,
+          "publicProduct": 0.000021844817343509422,
+          "deviations": [
+            4,
+            6,
+            10,
+            11,
+            13
+          ]
+        },
+        {
+          "row": "111211112X211",
+          "p": 0.00002217543369066303,
+          "fairOdds": 45094.94668512617,
+          "existingUnits": 0,
+          "fullHitPayoutOrdinary": 34457.54,
+          "fullHitPayoutSoleGuarantee": 200000,
+          "publicProduct": 0.000016481476017977806,
+          "deviations": [
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "row": "111X1111111X2",
+          "p": 0.000020431356709137673,
+          "fairOdds": 48944.37575713033,
+          "existingUnits": 0,
+          "fullHitPayoutOrdinary": 34457.54,
+          "fullHitPayoutSoleGuarantee": 200000,
+          "publicProduct": 0.000016609149967620963,
+          "deviations": [
+            4,
+            6,
+            7,
+            12,
+            13
+          ]
+        },
+        {
+          "row": "1111X1211X2XX",
+          "p": 0.00002001088576538647,
+          "fairOdds": 49972.80039096196,
+          "existingUnits": 0,
+          "fullHitPayoutOrdinary": 34457.54,
+          "fullHitPayoutSoleGuarantee": 200000,
+          "publicProduct": 0.00001614853420697435,
+          "deviations": [
+            5,
+            6,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "existingUnits": 1,
+      "eligibleCount": 188293,
+      "rows": [
+        {
+          "row": "1111212122111",
+          "p": 0.00004191796320409679,
+          "fairOdds": 23856.120945835137,
+          "existingUnits": 1,
+          "fullHitPayoutOrdinary": 17228.77,
+          "fullHitPayoutSoleGuarantee": 17228.77,
+          "publicProduct": 0.00002010617747839128,
+          "deviations": [
+            5,
+            6,
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "row": "1111112122122",
+          "p": 0.00003374369480706978,
+          "fairOdds": 29635.16608710217,
+          "existingUnits": 1,
+          "fullHitPayoutOrdinary": 17228.77,
+          "fullHitPayoutSoleGuarantee": 17228.77,
+          "publicProduct": 0.000016130388362225066,
+          "deviations": [
+            6,
+            9,
+            10,
+            13
+          ]
+        },
+        {
+          "row": "11112121X2X11",
+          "p": 0.000031040344314037874,
+          "fairOdds": 32216.13748491037,
+          "existingUnits": 1,
+          "fullHitPayoutOrdinary": 17228.77,
+          "fullHitPayoutSoleGuarantee": 17228.77,
+          "publicProduct": 0.000016620977423711592,
+          "deviations": [
+            5,
+            6,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "row": "11111221X1122",
+          "p": 0.00003088526227813327,
+          "fairOdds": 32377.90215263928,
+          "existingUnits": 1,
+          "fullHitPayoutOrdinary": 17228.77,
+          "fullHitPayoutSoleGuarantee": 17228.77,
+          "publicProduct": 0.000029148093625460987,
+          "deviations": [
+            9,
+            13
+          ]
+        },
+        {
+          "row": "11112121X2X21",
+          "p": 0.000029190411882061115,
+          "fairOdds": 34257.8242486036,
+          "existingUnits": 1,
+          "fullHitPayoutOrdinary": 17228.77,
+          "fullHitPayoutSoleGuarantee": 17228.77,
+          "publicProduct": 0.000020376781422686977,
+          "deviations": [
+            5,
+            6,
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "deviationCounts": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      7,
+      19
+    ],
+    [
+      182,
+      347
+    ],
+    [
+      2001,
+      3190
+    ],
+    [
+      12998,
+      14421
+    ],
+    [
+      54753,
+      35875
+    ],
+    [
+      149497,
+      53337
+    ],
+    [
+      273966,
+      46412
+    ],
+    [
+      339644,
+      23585
+    ],
+    [
+      284242,
+      8009
+    ],
+    [
+      157155,
+      2463
+    ],
+    [
+      52668,
+      546
+    ],
+    [
+      8088,
+      89
+    ]
+  ],
+  "checks": {
+    "sourceTotals": true,
+    "projectGenerator": true
+  },
+  "limitations": [
+    "Preliminary: snapshot counts can change before deadline",
+    "No future stakes or co-winners forecast",
+    "Odds from a single bookmaker, not market consensus",
+    "History through Dec30 PL, Dec29 LeagueOne/Two, Dec21 LaLiga",
+    "Starting lineups and all injuries/weather not verified",
+    "LeagueOne/Two goals-only fallback: no historical match xG"
+  ]
+}

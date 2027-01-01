@@ -1,0 +1,27 @@
+{
+  "sourceCommit": "8dc8f5f2536214d3fc18d04ef0a89c499a84bef0",
+  "sourceVersion": 8,
+  "copiedUnchanged": {
+    "bookmaker.js": "2a568b20e39a33bbb58ee2a8d518ff16feabbd4023fd729e1c37eb141e424851",
+    "build.py": "feb9618931f9cee1abef3857a455ed3237146f1fb9a527b9250ce793f2f85118",
+    "dist/VAKIO_13_Hajarivit.html": "ecc7a6e08ac1e09aa161face74aabf04ce83b7cfced662bf40eecf395162b972",
+    "dist/Vakio-siirto.zip": "d999a097f560fe169e374bf88b6c9a00538ae034411d0855b5353b5b94ddddb0",
+    "dist/index.html": "ecc7a6e08ac1e09aa161face74aabf04ce83b7cfced662bf40eecf395162b972",
+    "engine.js": "674480dcc12bf02feb3ee91e6522e476fd6e399ba31ab4d64cb80ee9c1ec0ca4",
+    "examples.json": "d7262de8303addb17adb5dd45499e402c36a04d2eed7a9a27727eb5fd358d46e",
+    "extension/OHJE.txt": "224b2f4e1d90ad93bab39919d87f478ab6507a43a2b36ab73c4ec28344657eba",
+    "extension/background.js": "1ff7dc90f4b4ffb7720adeb95edad13ae95f3721d5d7796970dd6cd8d29b89ad",
+    "extension/generator.js": "561dffa80fa4983101731ca2a53033c18ad92ee3bad1a0784cfa4d6e80e10e43",
+    "extension/manifest.json": "52f2a50a850c3025bd1b50bb2083d680757743ea1082dd20fccfcaab3bf70056",
+    "extension/veikkaus.js": "b051896b42ecc064cafc4ee9ab451c8676b5683957a8d42f2687564e75553b2a",
+    "pricing.js": "7f06565f1ff204d2f7fb3ac29fedd845ef108eec53a0b160a26d7128ab70f489",
+    "shell.html": "cd9716988402f881f2b44944e0d5d9625ba84e801a7d4dd0b9d459d718d56c9c",
+    "transfer.js": "891952406df46f576dc3ac5b16790d8d8745d84aff524c1abc69ee87fbe71ba5",
+    "ui.js": "70b8d8fdd7150fe201593b88c4b34451824551e14c518d8f75aeefc6fff51062",
+    "verify-14.cjs": "01d84585545e54bcfe9958d30b38b8ee11dcda2bf4b975dd22a5451f4c900245",
+    "verify-minwin.cjs": "25d8e2c9eb7b92ec3f8cc8822f82f9e43b4babdb277a860acb3811fc1cdff86d",
+    "verify-quotes.cjs": "7a3f946855691218ae18e4e194a6101581be56fdd6f1a15ebc527f6d0640afee",
+    "verify-transfer.cjs": "37e6098c7845298b3f2eeef693b41a3b5dd4ef5ebed62552e27695c2d1974cf1",
+    "verify.cjs": "88ad4c599ae122626eb52402c4ca0369da82437fba4c4c2027b0179d216dffc0"
+  }
+}

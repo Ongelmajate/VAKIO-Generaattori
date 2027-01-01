@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Vakio-siirto",
+  "description": "Vie VAKIO-hajarivigeneraattorin valitut rivit Veikkauksen Pelitiedosto-välilehdelle. Vahvistat pelin itse.",
+  "version": "1.0.2",
+  "minimum_chrome_version": "102",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["https://www.veikkaus.fi/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://vakio13-hajarivit-26.kroger-janne.chatgpt.site/*"],
+      "js": ["generator.js"]
+    },
+    {
+      "matches": ["https://vedot-icasino.veikkaus.fi/fi/pottivedot/vakio/a_*/pelitiedosto*"],
+      "js": ["veikkaus.js"]
+    }
+  ]
+}

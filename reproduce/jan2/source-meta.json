@@ -1,0 +1,19 @@
+{
+  "url": "https://www.veikkaus.fi/odds_data/vakio_1.zip",
+  "headers": {
+    "content-type": "application/zip",
+    "content-length": "855441",
+    "date": "Fri, 01 Jan 2027 15:53:59 GMT",
+    "last-modified": "Fri, 01 Jan 2027 15:50:05 GMT",
+    "etag": "\"80e3008c497d5cb42ec777ab9eeac9a3\"",
+    "accept-ranges": "bytes",
+    "x-cache": "Hit from cloudfront",
+    "via": "1.1 a9e92beb1f5ebae65f09cb0119f36d7a.cloudfront.net (CloudFront)",
+    "x-amz-cf-pop": "LAX54-P9",
+    "x-amz-cf-id": "ov9Md__5CvhEg-4w8L0oIYu7qAUhx2uwBOoInETpsdkj-EBUKAdJTQ==",
+    "age": "21",
+    "x-envoy-upstream-service-time": "352",
+    "server": "envoy",
+    "connection": "close"
+  }
+}

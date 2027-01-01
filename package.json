@@ -1,0 +1,12 @@
+{
+  "name": "vakio-generaattori",
+  "private": true,
+  "description": "VAKIO-rivigeneraattori, mallikoodi ja toistettava kierrosanalyysi",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "node verify.cjs && node verify-quotes.cjs && node verify-minwin.cjs && node verify-14.cjs && node verify-transfer.cjs",
+    "serve": "python3 -m http.server 8000 --directory dist",
+    "reproduce": "python3 reproduce/prepare.py && node reproduce/jan2/generate.cjs && python3 reproduce/jan2/ev.py"
+  },
+  "engines": { "node": ">=24" }
+}

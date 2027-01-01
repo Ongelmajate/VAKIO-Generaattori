@@ -1,0 +1,28 @@
+VAKIO-SIIRTO 1.0.2  |  Edge ja Chrome tietokoneella
+
+Laajennus on valinnainen. Ilman sitä valitse generaattorissa Vie Veikkaukseen ja Lataa ja avaa Veikkaus. Lisää ladattu tekstitiedosto oikean kierroksen Pelitiedosto-välilehdellä.
+
+Päivitys aiemmasta versiosta
+Tallenna kierros ja sulje vanhat siirtovälilehdet. Korvaa aiemmin ladatun laajennuskansion tiedostot tämän paketin tiedostoilla. Paina selaimen laajennussivulla Vakio-siirron päivityspainiketta ja tarkista versionumero 1.0.2. Päivitä generaattorisivu. Käytä vain yhtä laajennuksen kopiota.
+
+Asennus
+1. Pura ZIP-tiedosto pysyvään kansioon. Säilytä kaikki tiedostot yhdessä.
+2. Avaa Edge-selaimessa edge://extensions tai Chromessa chrome://extensions.
+3. Ota kehittäjätila käyttöön ja valitse puretun laajennuksen lataaminen. Valitse kansio, jonka sisällä on manifest.json.
+4. Tallenna mahdollinen avoin kierros ja päivitä generaattori samassa selaimessa.
+   https://vakio13-hajarivit-26.kroger-janne.chatgpt.site
+
+Käyttö
+1. Käytä avoimen kierroksen otteluita oikeassa järjestyksessä. Ohjelman tallennetut esimerkit ovat vanhoja kierroksia.
+2. Muodosta hajarivit. Rastita haluamasi rivit ja paina Vie Veikkaukseen.
+3. Valitse kierros ja tarkista ottelut, merkit, rivimäärä sekä kierroksen vähimmäispanoksella laskettu hinta. Valitse Siirrä Veikkauksen välilehdelle.
+4. Kirjaudu tarvittaessa Veikkauksessa. Paina Vakio-siirto-kohdassa Lisää pelitiedosto. Jos selaimen tai sivun versio ei tue siirtoa, lataa TXT ja lisää se itse.
+5. Tarkista Veikkauksen näyttämät tiedot ja hyväksy halutessasi peli itse. Tarkista hyväksytyt rivit omista peleistä ennen mahdollista uutta yritystä.
+
+Laajennus tarkistaa kierroksen, rivihinnan ja ottelujärjestyksen uudelleen ennen tiedoston luovutusta. Yhteyskatko tai muuttunut kierros estää luovutuksen. Samalle kierrokselle voi olla kerrallaan vain yksi odottava luonnos täsmälleen samoista riveistä. Käytön jälkeen ohjelma ei tiedä, onko peli hyväksytty. Tarkista pelin tila ennen uutta yritystä.
+
+Tietojen käyttö
+Laajennus toimii vain yllä olevan verkkogeneraattorin ja Veikkauksen Vakion Pelitiedosto-sivun välillä. Se hakee avoimet kierrokset www.veikkaus.fi-palvelusta ilman tilitietoja. Valitut rivit säilyvät selaimen istuntomuistissa yhtä välilehteä varten enintään 15 minuuttia tai kierroksen sulkeutumiseen asti. Käyttö tai sulkeminen poistaa siirtotiedot. Laajennus ei käsittele tunnuksia, maksa tai hyväksy peliä. Voit poistaa sen selaimen laajennuksista.
+
+Veikkauksen ohje
+https://github.com/veikkaus/sport-games-robot#pelitiedostojen-pelaaminen-vedonly%C3%B6nniss%C3%A4

@@ -1,0 +1,28 @@
+const fs=require('fs'),assert=require('assert');
+const generate=Function(fs.readFileSync('engine.js','utf8')+';return generator')();
+const parse=Function(fs.readFileSync('bookmaker.js','utf8')+';return parseMatchRows')();
+const cfg={p:Array.from({length:14},(_,i)=>[.41+i*.005,.29-i*.002,.30-i*.003]),q:Array.from({length:14},()=>[.34,.33,.33]),masks:Array(14).fill(7),lo:[0,0,0,0],hi:[14,14,14,14],price:.1,limit:1,diff:1,order:'balanced',seed:20261229,minValue:0,maxValue:Infinity,fairMin:0,fairMax:Infinity,turn:0,pot:0,emin:0,emax:Infinity,paymin:0,paymax:Infinity,minWin:0,payoutQuotes:[],excluded:[]};
+const r=generate(cfg);
+assert.equal(r.raw,4782969);assert.equal(r.lines[0].s.length,14);assert.equal(r.coverage.length,4);
+// Independent Poisson-binomial probabilities: 14, >=13, >=12, >=11 hits.
+let misses=[1];
+r.lines[0].d.forEach((v,i)=>{const a=cfg.p[i][v],next=Array(misses.length+1).fill(0);misses.forEach((w,k)=>{next[k]+=w*a;next[k+1]+=w*(1-a)});misses=next});
+r.coverage.forEach((v,k)=>assert(Math.abs(v-misses.slice(0,k+1).reduce((a,b)=>a+b,0))<1e-12));
+const sparse={...cfg,masks:[...Array(11).fill(1),7,7,7],order:'spread',limit:5,diff:2};
+const s=generate(sparse);assert.equal(s.lines.length,5);
+assert.deepStrictEqual(s,generate(sparse,()=>{},s.lines.map(x=>x.s)));
+for(let i=0;i<s.lines.length;i++)for(let j=0;j<i;j++)assert([...s.lines[i].s].filter((v,k)=>v!==s.lines[j].s[k]).length>=2);
+const quotes=s.lines.map((l,i)=>({row:l.s,pay:i?5000:4999.99}));
+const accepted=generate({...sparse,order:'balanced',minWin:5000,payoutQuotes:quotes});
+assert(accepted.lines.length>0&&accepted.lines.every(l=>l.win===5000&&l.winSource==='Veikkaus'));
+assert.equal(parse(Array(14).fill('Ottelu;34;33;33;41;29;30;2.4;3.3;3.1;Veikkaus;29.12.2026').join('\n'),'both').length,14);
+assert.throws(()=>generate({...cfg,p:Array(15).fill([.4,.3,.3])}));
+console.log('PASS: 14 matches; 4,782,969 rows; exact 14/13/12/11 coverage; high-position mark distance; restore; 5000 EUR quotes; 14-match import');
+const today=JSON.parse(fs.readFileSync('examples.json','utf8')).find(x=>x.d==='2026-12-29');
+const norm=a=>a.map(v=>v/a.reduce((x,y)=>x+y,0));
+assert.equal(today.matches.length,14);assert.equal(today.rowPrice,.1);
+assert.equal(today.payoutSnapshot.rows.length,24);
+assert(!today.payoutSnapshot.rows.some(r=>r.row==='11222222222122'));
+const current=generate({...cfg,p:today.matches.map(m=>norm(m.slice(4))),q:today.matches.map(m=>norm(m.slice(1,4))),minWin:5000,payoutQuotes:today.payoutSnapshot.rows});
+assert.equal(current.lines.length,0);
+console.log('PASS: current round rejects all 24 below-threshold quotes; extreme diagnostic not included');
